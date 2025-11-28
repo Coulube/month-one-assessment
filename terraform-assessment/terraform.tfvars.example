@@ -1,0 +1,14 @@
+# AWS region to deploy resources
+region = "eu-north-1"
+
+# My laptop's real public IP address (NO /32)
+my_ip = "102.89.68.105"
+
+# Name of the EC2 key pair you created in AWS → EC2 → Key pairs
+key_pair_name = "altschool-key"
+
+# Instance types
+bastion_instance_type = "t3.micro"
+web_instance_type     = "t3.micro"
+db_instance_type      = "t3.small"
+
